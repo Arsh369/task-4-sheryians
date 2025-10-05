@@ -1,0 +1,265 @@
+@font-face {
+  font-family: "Apple";
+  src: url(sf-pro-display_medium.woff2) format("woff2");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Apple";
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.navBar {
+  height: 2%;
+  width: 100%;
+  background-color: #1a1919;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 42px;
+  padding: 23px 0;
+  position: fixed;
+  opacity: 0.8;
+}
+
+.navBar a {
+  color: white;
+  font-weight: 50;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navBar a i {
+  font-size: 1rem;
+}
+
+#heroSection {
+  height: 77%;
+  width: 100%;
+  background-image: url(hero_iphone_17_pro.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#heroSection h1 {
+  background-color: black;
+  color: white;
+  font-size: 4rem;
+  padding-top: 6rem;
+  text-align: center;
+}
+
+#heroSection h2 {
+  margin: 1rem 0;
+  color: white;
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 100;
+}
+
+#airSection {
+  margin-top: 20px;
+  height: 68%;
+  width: 100%;
+  background-image: url(hero_iphone_air__0gxyavihpiqu_largetall.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#airSection h1 {
+  color: black;
+  font-size: 4rem;
+  padding: 3rem 0 2rem 0;
+  text-align: center;
+}
+
+#airSection h2 {
+  color: black;
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 100;
+}
+
+#standardSection {
+  margin-top: 20px;
+  height: 68%;
+  width: 100%;
+  background-image: url(hero_iphone_17__c5vvimu9a20y_largetall.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#standardSection h1 {
+  color: black;
+  font-size: 4rem;
+  padding: 3rem 0 2rem 0;
+  text-align: center;
+  font-family: "Apple";
+}
+
+#standardSection h2 {
+  color: black;
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 100;
+  font-family: "Apple";
+}
+
+.actionBtns,
+.actionBtnsSmall {
+  height: 10%;
+  width: 100%;
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.actionBtns button,
+.actionBtnsSmall button {
+  padding: 0.8rem 1.8rem;
+  font-size: 1.3rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 100px;
+}
+
+.btnBuy,
+.btnBuySm {
+  background-color: transparent;
+  border: 2px solid #0077ed;
+  color: #0077ed;
+}
+
+.btnBuy:hover,
+.btnBuySm:hover {
+  background-color: #0077ed;
+  color: white;
+}
+
+.btnLearn,
+.btnLearnSm {
+  background-color: #0077ed;
+  color: white;
+}
+
+
+#productWrapper {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.productLeft,
+.productRight {
+  height: 100%;
+  width: 50%;
+  padding: 0 10px;
+}
+
+.productLeft {
+  padding-left: 20px;
+}
+
+.productRight {
+  padding-right: 20px;
+}
+
+.card {
+  margin-top: 20px;
+  height: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.cardTitle {
+  padding-top: 2rem;
+  font-size: 2rem;
+  font-weight: 100;
+}
+
+.cardTitle strong {
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.cardSubtitle {
+  font-size: 1.4rem;
+  font-weight: 100;
+}
+
+.cardActions {
+  padding-top: 10px;
+  display: flex;
+  gap: 30px;
+}
+
+.btnBuyXs,
+.btnLearnXs {
+  padding: 0.5rem 1rem;
+  font-size: 18px;
+  border-radius: 30px;
+  font-weight: 100;
+  cursor: pointer;
+}
+
+.btnBuyXs {
+  background-color: transparent;
+  border: 2px solid #0077ed;
+  color: #0077ed;
+}
+
+.btnLearnXs {
+  background-color: #0077ed;
+  border: none;
+  color: white;
+}
+
+.btnBuyXs:hover {
+  background-color: #0077ed;
+  color: white;
+}
+
+.watchCard {
+  background-image: url(promo_apple_watch_series_11__b63hxviqvonm_large.jpg);
+}
+
+.macCard {
+  background-image: url(promo_macbook_air__fqowrtnxewqe_large.jpg);
+}
+
+.tradeCard {
+  background-image: url(promo_iphone_tradein__bugw15ka691e_large.jpg);
+}
+
+.airpodsCard {
+  background-image: url(promo_airpodspro_3__f6xmza7bglei_large.jpg);
+}
+
+.ipadCard {
+  background-image: url(promo_ipad_air_avail__6i02t7nujr62_large.jpg);
+}
+
+.creditCard {
+  background-image: url(promo_apple_card__5cm7draujpey_large.jpg);
+}
